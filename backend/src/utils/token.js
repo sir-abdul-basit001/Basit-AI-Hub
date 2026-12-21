@@ -21,11 +21,10 @@ export const verifyAccessToken = (token) =>
   jwt.verify(token, env.JWT_SECRET, {
     algorithms: ["HS256"],
   })
-
 const baseCookie = () => ({
   httpOnly: true,
   secure: env.isProd,
-  sameSite: env.isProd ? "none" : "lax",
+  sameSite: "lax",
   path: "/",
 })
 
