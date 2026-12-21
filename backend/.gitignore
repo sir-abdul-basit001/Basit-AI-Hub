@@ -123,3 +123,8 @@ dist
 
 # End of https://mrkandreev.name/snippets/gitignore-generator/#Node
 
+# Environment files and build output
+.env
+.env.*
+!.env.example
+dist/
