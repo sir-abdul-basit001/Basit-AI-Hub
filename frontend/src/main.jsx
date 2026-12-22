@@ -7,15 +7,14 @@ import App from "./App.jsx"
 import { AuthProvider } from "./context/AuthContext.jsx"
 import "./index.css"
 
-console.log("Google Client ID:", import.meta.env.VITE_GOOGLE_CLIENT_ID)
 ReactDOM.createRoot(document.getElementById("root")).render(
-  <GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID}>
-    <React.StrictMode>
+  <React.StrictMode>
+    <GoogleOAuthProvider clientId={import.meta.env.VITE_GOOGLE_CLIENT_ID}>
       <BrowserRouter>
         <AuthProvider>
           <App />
         </AuthProvider>
       </BrowserRouter>
-    </React.StrictMode>
-  </GoogleOAuthProvider>,
+    </GoogleOAuthProvider>
+  </React.StrictMode>,
 )
